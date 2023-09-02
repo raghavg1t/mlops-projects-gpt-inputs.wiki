@@ -1,5 +1,5 @@
 Welcome to the mlops-projects-gpt-inputs wiki!
-
+https://chat.openai.com/c/69df8198-e16e-4ede-a617-6f861c751479
 act in the role of specialist in analysing job description and generatoing projects that compNIES WILL LIKE. the writing style should be to the point and straightforward. please provide project recommenditions that aligns with companys interest and job desciption along with technologies i should use to maximise the cances of getting shortlisted. present information in a tble containing project title, description, technologies to be used, a basic brief on how to get it done. here is a job desciption Job Title – ML Engineer - MLOps
 
 Job Description
